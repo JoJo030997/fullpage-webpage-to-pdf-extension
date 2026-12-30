@@ -1,5 +1,7 @@
 # Full-Page Webpage to PDF (Chrome Extension)
 
+![Full-Page Webpage to PDF Workflow Overview](docs/screenshot.png)
+
 A lightweight, 100% local Manifest V3 Chrome extension that captures an entire scrolling webpage and saves it cleanly as a PDF document. Ideal for website QA reviews, visual documentation, and archiving web layouts before and after updates.
 
 ## Features
